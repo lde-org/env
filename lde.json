@@ -10,6 +10,7 @@
 		"windows": ["env.raw.windows"],
 		"linux": ["env.raw.posix", "env.raw.linux"],
 		"macos": ["env.raw.posix", "env.raw.macos"],
+		"ios": ["env.raw.posix", "env.raw.macos"],
 		"bsd": ["env.raw.posix", "env.raw.bsd"],
 		"unix": ["env.raw.posix"]
 	},
