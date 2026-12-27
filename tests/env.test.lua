@@ -76,5 +76,3 @@ end)
 test.it("tmpfile path contains the luaenv_ prefix", function()
 	test.includes(env.tmpfile(), "luaenv_")
 end)
-
-return test.run()
